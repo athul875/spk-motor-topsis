@@ -1,0 +1,109 @@
+Kode,Alternatif,Merek,Tahun,Kategori,Klasifikasi Komuter,Harga OTR (Juta) Cost,Konsumsi BBM (kmL) Benefit,Kapasitas Mesin(cc) Benefit,Tenaga (HP) Benefit,Berat (kg) Cost,Kesesuaian Kategori (Skor) Benefit
+A1,Honda BeAT CBS,Honda,2025,Scooter,Matic / Scooter (CVT Otomatis),18.5,60.6,109.5,8.9,87,5
+A2,Honda BeAT Deluxe,Honda,2025,Scooter,Matic / Scooter (CVT Otomatis),19.4,60.6,109.5,8.9,88,5
+A3,Honda BeAT Deluxe Smart Key,Honda,2025,Scooter,Matic / Scooter (CVT Otomatis),19.9,60.6,109.5,8.9,88,5
+A4,Honda BeAT Street,Honda,2025,Scooter,Matic / Scooter (CVT Otomatis),19.4,60.6,109.5,8.9,89,5
+A5,Honda Genio CBS,Honda,2025,Scooter,Matic / Scooter (CVT Otomatis),19.6,59.1,109.5,8.9,92,5
+A6,Honda Genio CBS-ISS,Honda,2025,Scooter,Matic / Scooter (CVT Otomatis),20.2,59.1,109.5,8.9,93,5
+A7,Honda Scoopy Fashion,Honda,2025,Scooter,Matic / Scooter (CVT Otomatis),22.5,59,109.5,8.9,94,5
+A8,Honda Scoopy Prestige,Honda,2025,Scooter,Matic / Scooter (CVT Otomatis),23.3,59,109.5,8.9,93,5
+A9,Honda Vario 125 CBS,Honda,2025,Scooter,Matic / Scooter (CVT Otomatis),23.4,51.7,124.8,11,111,5
+A10,Honda Vario 125 CBS-ISS,Honda,2025,Scooter,Matic / Scooter (CVT Otomatis),25.1,51.7,124.8,11,112,5
+A11,Honda Vario 160 CBS Active,Honda,2025,Scooter,Matic / Scooter (CVT Otomatis),27.4,46.9,156.9,15.2,115,5
+A12,Honda Vario 160 ABS,Honda,2025,Scooter,Matic / Scooter (CVT Otomatis),30.2,46.9,156.9,15.2,117,5
+A13,Honda Stylo 160 CBS,Honda,2025,Scooter,Matic / Scooter (CVT Otomatis),28.4,45,156.9,15.2,115,5
+A14,Honda Stylo 160 ABS,Honda,2025,Scooter,Matic / Scooter (CVT Otomatis),31.4,45,156.9,15.2,118,5
+A15,Honda PCX 160 CBS,Honda,2025,Scooter,Matic / Scooter (CVT Otomatis),33.4,45,156.9,15.8,131,5
+A16,Honda PCX 160 ABS RoadSync,Honda,2025,Scooter,Matic / Scooter (CVT Otomatis),36.9,45,156.9,15.8,132,5
+A17,Honda ADV 160 CBS,Honda,2025,Scooter,Matic / Scooter (CVT Otomatis),36.6,45,156.9,15.8,133,5
+A18,Honda ADV 160 ABS,Honda,2025,Scooter,Matic / Scooter (CVT Otomatis),39.6,45,156.9,15.8,133,5
+A19,Honda Revo X,Honda,2025,Cub / Underbone,Bebek / Cub (Semi-Otomatis),18.6,59.8,109.2,8.8,97.5,4
+A20,Honda Supra X 125 FI CW,Honda,2025,Cub / Underbone,Bebek / Cub (Semi-Otomatis),21,57.2,124.9,9.9,106,4
+A21,Honda Supra GTR 150,Honda,2025,Cub / Underbone,Naked / Classic / Touring Tegak (Kopling Manual),26,42.2,149.2,16.1,119,3
+A22,Honda Sonic 150R,Honda,2025,Cub / Underbone,Naked / Classic / Touring Tegak (Kopling Manual),27.1,40.9,149.2,15.8,114,3
+A23,Honda CB150 Verza,Honda,2025,Naked bike,Naked / Classic / Touring Tegak (Kopling Manual),22.8,43.5,149.2,12.9,129,3
+A24,Honda CB150R StreetFire,Honda,2025,Naked bike,Naked / Classic / Touring Tegak (Kopling Manual),31.8,40.5,149.2,16.7,134,3
+A25,Honda CB150X,Honda,2025,Adventure / Touring,Naked / Classic / Touring Tegak (Kopling Manual),34.5,38,149.2,15.4,139,3
+A26,Honda CBR150R,Honda,2025,Sport,Sport Fairing (Kopling Manual & Menunduk),38.6,41.5,149.2,16.9,137,2
+A27,Honda CRF150L,Honda,2025,Enduro / offroad,Trail / Enduro / Supermoto (Kopling Manual & Jok Tinggi),37.2,39.3,149.2,12.7,122,1
+A28,Honda Monkey 125,Honda,2025,Allround,Mini-Retro Tegak (Kopling Manual),83.4,66.7,124.9,9.3,104,3
+A29,Honda Super Cub C125,Honda,2025,Cub / Underbone,Bebek / Cub (Semi-Otomatis),77.8,65,124.9,9.7,108,4
+A30,Honda CBR250RR,Honda,2025,Sport,Sport Fairing (Kopling Manual & Menunduk),64.8,28.5,249.7,38.2,166,2
+A31,Honda CBR250RR SP QS,Honda,2025,Sport,Sport Fairing (Kopling Manual & Menunduk),76.9,27.8,249.7,41.6,168,2
+A32,Honda CRF250L,Honda,2025,Enduro / offroad,Trail / Enduro / Supermoto (Kopling Manual & Jok Tinggi),79.9,31.1,249.6,22.8,140,1
+A33,Honda CRF250 Rally,Honda,2025,Enduro / offroad,Trail / Enduro / Supermoto (Kopling Manual & Jok Tinggi),93.3,30.5,249.6,22.8,152,1
+A34,Honda Forza 250,Honda,2025,Scooter,Matic / Scooter (CVT Otomatis),90.5,33.5,249,22.8,186,5
+A35,Yamaha Mio M3 125,Yamaha,2025,Scooter,Matic / Scooter (CVT Otomatis),17.9,50,125,9.4,94,5
+A36,Yamaha Gear 125 Standard,Yamaha,2025,Scooter,Matic / Scooter (CVT Otomatis),18.7,50.5,125,9.4,95,5
+A37,Yamaha Gear Ultima 125 Hybrid,Yamaha,2025,Scooter,Matic / Scooter (CVT Otomatis),19.9,53,125,8.3,95,5
+A38,Yamaha X-Ride 125,Yamaha,2025,Scooter,Matic / Scooter (CVT Otomatis),20.5,49,125,9.4,98,5
+A39,Yamaha FreeGo 125 Standard,Yamaha,2025,Scooter,Matic / Scooter (CVT Otomatis),21.8,48.5,125,9.4,101,5
+A40,Yamaha FreeGo 125 Connected,Yamaha,2025,Scooter,Matic / Scooter (CVT Otomatis),23.6,48.5,125,9.4,102,5
+A41,Yamaha Fazzio Hybrid,Yamaha,2025,Scooter,Matic / Scooter (CVT Otomatis),21.5,51.6,124.9,8.3,95,5
+A42,Yamaha Fazzio Hybrid Lux,Yamaha,2025,Scooter,Matic / Scooter (CVT Otomatis),23.9,51.6,124.9,8.3,95,5
+A43,Yamaha Grand Filano Hybrid Neo,Yamaha,2025,Scooter,Matic / Scooter (CVT Otomatis),27.5,51,124.9,8.2,100,5
+A44,Yamaha Grand Filano Hybrid Lux,Yamaha,2025,Scooter,Matic / Scooter (CVT Otomatis),28,51,124.9,8.2,100,5
+A45,Yamaha Lexi LX 155 Standard,Yamaha,2025,Scooter,Matic / Scooter (CVT Otomatis),25.8,44,155.1,15.1,116,5
+A46,Yamaha Lexi LX 155 Connected ABS,Yamaha,2025,Scooter,Matic / Scooter (CVT Otomatis),30.3,44,155.1,15.1,118,5
+A47,Yamaha Aerox 155 Connected,Yamaha,2025,Scooter,Matic / Scooter (CVT Otomatis),28.3,42,155.1,15.1,122,5
+A48,Yamaha Aerox Alpha Turbo,Yamaha,2025,Scooter,Matic / Scooter (CVT Otomatis),39.5,42.5,155.1,15.1,130,5
+A49,Yamaha NMAX Neo,Yamaha,2025,Scooter,Matic / Scooter (CVT Otomatis),32.8,42.5,155.1,15.1,130,5
+A50,Yamaha NMAX Turbo,Yamaha,2025,Scooter,Matic / Scooter (CVT Otomatis),37.9,42.5,155.1,15.1,133,5
+A51,Yamaha NMAX Turbo Tech MAX,Yamaha,2025,Scooter,Matic / Scooter (CVT Otomatis),43.4,42.5,155.1,15.1,135,5
+A52,Yamaha Vega Force,Yamaha,2025,Cub / Underbone,Bebek / Cub (Semi-Otomatis),18.6,55.6,114,8.6,96,4
+A53,Yamaha Jupiter Z1,Yamaha,2025,Cub / Underbone,Bebek / Cub (Semi-Otomatis),20.8,53.5,113.7,9.9,101,4
+A54,Yamaha MX King 150,Yamaha,2025,Cub / Underbone,Naked / Classic / Touring Tegak (Kopling Manual),26.5,45.5,149.8,15.1,116,3
+A55,Yamaha Vixion 150,Yamaha,2025,Naked bike,Naked / Classic / Touring Tegak (Kopling Manual),29.8,44.5,149.8,16.4,132,3
+A56,Yamaha Vixion R,Yamaha,2025,Naked bike,Naked / Classic / Touring Tegak (Kopling Manual),33.5,44.8,155.1,19,131,3
+A57,Yamaha MT-15,Yamaha,2025,Naked bike,Naked / Classic / Touring Tegak (Kopling Manual),38.9,46.9,155.1,19,133,3
+A58,Yamaha XSR 155,Yamaha,2025,Classic,Naked / Classic / Touring Tegak (Kopling Manual),38.5,44.5,155.1,19,134,3
+A59,Yamaha R15 Connected,Yamaha,2025,Sport,Sport Fairing (Kopling Manual & Menunduk),40.3,47.6,155.1,19,137,2
+A60,Yamaha R15M Connected-ABS,Yamaha,2025,Sport,Sport Fairing (Kopling Manual & Menunduk),44.9,47.6,155.1,19,140,2
+A61,Yamaha WR155R,Yamaha,2025,Enduro / offroad,Trail / Enduro / Supermoto (Kopling Manual & Jok Tinggi),39,42.5,155.1,16.5,134,1
+A62,Yamaha MT-25,Yamaha,2025,Naked bike,Naked / Classic / Touring Tegak (Kopling Manual),58.2,28,250,35.5,165,3
+A63,Yamaha YZF-R25,Yamaha,2025,Sport,Sport Fairing (Kopling Manual & Menunduk),64.5,27.5,250,35.5,166,2
+A64,Yamaha XMAX 250 Connected,Yamaha,2025,Scooter,Matic / Scooter (CVT Otomatis),66.8,33.3,249.8,22.5,181,5
+A65,Suzuki Nex II,Suzuki,2025,Scooter,Matic / Scooter (CVT Otomatis),19.9,54,113,9.2,93,5
+A66,Suzuki Nex Crossover,Suzuki,2025,Scooter,Matic / Scooter (CVT Otomatis),21,53.5,113,9.2,94,5
+A67,Suzuki Address FI,Suzuki,2025,Scooter,Matic / Scooter (CVT Otomatis),20.6,61.7,113,9.2,97,5
+A68,Suzuki Burgman Street 125EX,Suzuki,2025,Scooter,Matic / Scooter (CVT Otomatis),26.2,52.6,124,8.5,111,5
+A69,Suzuki Satria F150,Suzuki,2025,Cub / Underbone,Naked / Classic / Touring Tegak (Kopling Manual),28.9,44,147.3,18.2,109,3
+A70,Suzuki GSX-S150,Suzuki,2025,Naked bike,Naked / Classic / Touring Tegak (Kopling Manual),31.9,52.1,147.3,18.9,130,3
+A71,Suzuki GSX-R150,Suzuki,2025,Sport,Sport Fairing (Kopling Manual & Menunduk),35.3,52.1,147.3,18.9,131,2
+A72,Suzuki Gixxer SF 250,Suzuki,2025,Sport,Sport Fairing (Kopling Manual & Menunduk),55.5,35,249,26.5,161,2
+A73,Suzuki V-Strom 250 SX,Suzuki,2025,Adventure / Touring,Naked / Classic / Touring Tegak (Kopling Manual),59.5,36,249,26.1,167,3
+A74,Kawasaki Z125 Pro,Kawasaki,2025,Naked bike,Naked / Classic / Touring Tegak (Kopling Manual),49.3,44.5,125,9.3,101,3
+A75,Kawasaki KLX150 S,Kawasaki,2025,Enduro / offroad,Trail / Enduro / Supermoto (Kopling Manual & Jok Tinggi),33.8,39.5,144,11.8,116,1
+A76,Kawasaki KLX150,Kawasaki,2025,Enduro / offroad,Trail / Enduro / Supermoto (Kopling Manual & Jok Tinggi),37.4,39,144,11.8,118,1
+A77,Kawasaki KLX150 SM,Kawasaki,2025,Super motard,Trail / Enduro / Supermoto (Kopling Manual & Jok Tinggi),37.9,38.5,144,11.8,119,1
+A78,Kawasaki W175 SE,Kawasaki,2025,Classic,Naked / Classic / Touring Tegak (Kopling Manual),35.1,40,177,13,126,3
+A79,Kawasaki W175 Cafe,Kawasaki,2025,Classic,Naked / Classic / Touring Tegak (Kopling Manual),36.4,40,177,13,126,3
+A80,Kawasaki KLX230 S,Kawasaki,2025,Enduro / offroad,Trail / Enduro / Supermoto (Kopling Manual & Jok Tinggi),50.2,34.5,233,18.8,133,1
+A81,Kawasaki KLX230 SM,Kawasaki,2025,Super motard,Trail / Enduro / Supermoto (Kopling Manual & Jok Tinggi),56.3,34.5,233,18.8,136,1
+A82,Kawasaki KLX250,Kawasaki,2025,Enduro / offroad,Trail / Enduro / Supermoto (Kopling Manual & Jok Tinggi),71.7,32,249,21.5,138,1
+A83,Kawasaki Ninja 250,Kawasaki,2025,Sport,Sport Fairing (Kopling Manual & Menunduk),68.4,27.2,249,38.5,164,2
+A84,Kawasaki Ninja 250 ABS SE,Kawasaki,2025,Sport,Sport Fairing (Kopling Manual & Menunduk),79.9,26.8,249,38.5,166,2
+A85,Kawasaki Ninja ZX-25R,Kawasaki,2025,Sport,Sport Fairing (Kopling Manual & Menunduk),109,22.5,249.8,50.3,182,2
+A86,Kawasaki Versys-X 250,Kawasaki,2025,Adventure / Touring,Naked / Classic / Touring Tegak (Kopling Manual),72.1,26.5,249,33.5,175,3
+A87,TVS Dazz,TVS,2025,Scooter,Matic / Scooter (CVT Otomatis),15.1,52,109.7,8.7,93,5
+A88,TVS Callisto 110,TVS,2025,Scooter,Matic / Scooter (CVT Otomatis),19.5,50,109.7,7.8,107,5
+A89,TVS Callisto 125,TVS,2025,Scooter,Matic / Scooter (CVT Otomatis),22.2,49,124.8,8.1,109,5
+A90,TVS NTorq 125,TVS,2025,Scooter,Matic / Scooter (CVT Otomatis),20.6,47,124.8,9.3,118,5
+A91,TVS NTorq 125 Race XP,TVS,2025,Scooter,Matic / Scooter (CVT Otomatis),21.3,46.5,124.8,10.1,118,5
+A92,TVS Max 125 Semi Trail,TVS,2025,Naked bike,Naked / Classic / Touring Tegak (Kopling Manual),16.5,48,124.5,10.9,117,3
+A93,TVS Apache RTR 200 4V,TVS,2025,Naked bike,Naked / Classic / Touring Tegak (Kopling Manual),30.2,38.5,197.8,20.5,152,3
+A94,TVS Ronin,TVS,2025,Classic,Naked / Classic / Touring Tegak (Kopling Manual),35.7,42,225.9,20.1,160,3
+A95,Piaggio Liberty S 125,Piaggio,2025,Scooter,Matic / Scooter (CVT Otomatis),39.8,40,124.5,10.2,116,5
+A96,Piaggio Medley S 150 i-get,Piaggio,2025,Scooter,Matic / Scooter (CVT Otomatis),56.2,43.5,155.1,14.8,136,5
+A97,Vespa LX 125 i-get,Vespa,2025,Scooter,Matic / Scooter (CVT Otomatis),45.3,41,124.5,10.2,114,5
+A98,Vespa Primavera 150 i-get ABS,Vespa,2025,Scooter,Matic / Scooter (CVT Otomatis),54.1,40,154.8,12.7,120,5
+A99,Vespa Sprint 150 i-get ABS,Vespa,2025,Scooter,Matic / Scooter (CVT Otomatis),57.1,39.5,154.8,12.7,120,5
+A100,Vespa GTS Classic 150 i-get,Vespa,2025,Scooter,Matic / Scooter (CVT Otomatis),79.8,38.5,155.1,15.4,140,5
+A101,Benelli TNT 135,Benelli,2025,"Minibike, sport",Sport Fairing (Kopling Manual & Menunduk),29.8,43.5,134.7,11.3,121,2
+A102,Benelli Motobi 200 Evo,Benelli,2025,Classic,Naked / Classic / Touring Tegak (Kopling Manual),32.8,35,197,12.7,156,3
+A103,Benelli Leoncino 250,Benelli,2025,Super motard,Trail / Enduro / Supermoto (Kopling Manual & Jok Tinggi),53.5,35.7,249,25.5,162,1
+A104,Benelli TRK 251,Benelli,2025,Adventure / Touring,Naked / Classic / Touring Tegak (Kopling Manual),54.2,31,249.2,24.1,153,3
+A105,KTM Duke 200,KTM,2025,Naked bike,Naked / Classic / Touring Tegak (Kopling Manual),52,35,199.5,25.5,159,3
+A106,KTM RC 200,KTM,2025,Sport,Sport Fairing (Kopling Manual & Menunduk),54.5,34.5,199.5,25.5,160,2
+A107,KTM Duke 250,KTM,2025,Naked bike,Naked / Classic / Touring Tegak (Kopling Manual),65,30.9,248.8,29.5,162,3
+A108,KTM 390 Adventure,KTM,2025,Adventure / Touring,Naked / Classic / Touring Tegak (Kopling Manual),128,29.7,373.2,43,172,3

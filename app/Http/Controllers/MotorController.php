@@ -90,7 +90,7 @@ class MotorController extends Controller
     private function validateMotor(Request $request, ?int $ignoreId = null): array
     {
         return $request->validate([
-            'kode'                => 'required|string|max:10|unique:motorcycles,kode,' . $ignoreId,
+            'kode'                => 'required|string|max:10|unique:motors,kode,' . $ignoreId,
             'alternatif'          => 'required|string|max:255',
             'merek'               => 'required|string|max:50',
             'tahun'               => 'required|integer|min:2020|max:2030',

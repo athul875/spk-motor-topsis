@@ -11,7 +11,7 @@ Route::get('/', [DashboardController::class, 'index'])->name('dashboard');
 
 // 2. Dataset & CRUD Motor
 Route::resource('dataset', MotorController::class)
-    ->parameters(['dataset' => 'motorS'])
+    ->parameters(['dataset' => 'motor'])
     ->except(['show']);
 Route::post('dataset/import', [MotorController::class, 'import'])->name('dataset.import');
 
